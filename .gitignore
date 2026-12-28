@@ -1,0 +1,11 @@
+# Local datasets & generated outputs
+data/
+submission.csv
+outputs/
+
+# Python & cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
